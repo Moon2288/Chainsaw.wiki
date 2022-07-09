@@ -1,0 +1,3 @@
+# Welcome to the Chainsaw wiki!
+
+Despite its name, Chainsaw is not a mod about trees or cutting them down. It is an in-development Minecraft mod where you can craft and program your very own computer (when it stops being an empty baseplate project, which might be never). I'll admit, not an original concept, but what makes Chainsaw special is the textures. It has nicer looking textures. That's about it.
